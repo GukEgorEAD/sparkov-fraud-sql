@@ -1,0 +1,4 @@
+rule,threshold,train_precision,train_recall,train_f1
+R1 night_amount,275,0.4213,0.6139,0.4997
+R2 amt_spike,9.0,0.2705,0.3569,0.3078
+R3 spend_24h,2250,0.3918,0.4981,0.4386

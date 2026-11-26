@@ -1,0 +1,3 @@
+split,n,fraud,fraud_pct,fraud_amount,fraud_amount_pct
+train,1296675,7506,0.579,3988088.61,4.37
+test,555719,2145,0.386,1133324.68,2.94
