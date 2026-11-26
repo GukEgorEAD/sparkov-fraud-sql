@@ -1,0 +1,14 @@
+# Исходные данные большие (около 500 МБ), GitHub не принимает файлы больше 100 МБ
+data/*.csv
+data/*.zip
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
