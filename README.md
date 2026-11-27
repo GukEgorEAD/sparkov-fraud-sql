@@ -58,18 +58,6 @@
 
 ![Качество правил на test](figures/rules_test.png)
 
-## Как запустить
-
-Нужны PostgreSQL (я использовал версию 17) и Python 3 с библиотеками из `requirements.txt`.
-
-1. Скачайте `fraudTrain.csv` и `fraudTest.csv` с Kaggle и положите их в папку `data`.
-2. Установите библиотеки: `pip install -r requirements.txt`.
-3. Запустите весь конвейер:
-   * Windows: `run_all.bat` (в нём указан путь к PostgreSQL 17, для другой версии поправьте одну строку);
-   * Linux или macOS: `bash run_all.sh`.
-
-Скрипт создаст базу `fraud`, выполнит SQL-файлы по порядку, сверит результат с pandas, построит графики и напечатает ключевые числа.
-
 ## Структура
 
 ```
